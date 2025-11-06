@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:fillViewport="true"
+    android:background="#FAF7FF"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:text="AI Voice Notes"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#2B1E4B"
+            android:layout_marginBottom="12dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <Button
+                android:id="@+id/btnRecord"
+                android:text="🎙️  Start"
+                android:layout_weight="1"
+                android:backgroundTint="#6C47FF"
+                android:textAllCaps="false"
+                android:layout_marginEnd="8dp"
+                android:layout_width="0dp"
+                android:layout_height="48dp"/>
+            <Button
+                android:id="@+id/btnStop"
+                android:text="⏹  Stop"
+                android:layout_weight="1"
+                android:backgroundTint="#8D6BFF"
+                android:textAllCaps="false"
+                android:layout_width="0dp"
+                android:layout_height="48dp"/>
+        </LinearLayout>
+
+        <TextView
+            android:text="Transcript"
+            android:textStyle="bold"
+            android:textColor="#4C3A84"
+            android:layout_marginTop="16dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+        <TextView
+            android:id="@+id/tvTranscript"
+            android:layout_marginTop="6dp"
+            android:padding="12dp"
+            android:background="@android:color/white"
+            android:elevation="2dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/btnSummarize"
+            android:text="✨  Summarize"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#6C47FF"
+            android:textAllCaps="false"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"/>
+
+        <TextView
+            android:text="Summary"
+            android:textStyle="bold"
+            android:textColor="#4C3A84"
+            android:layout_marginTop="16dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+        <TextView
+            android:id="@+id/tvSummary"
+            android:layout_marginTop="6dp"
+            android:padding="12dp"
+            android:background="@android:color/white"
+            android:elevation="2dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+</ScrollView>
